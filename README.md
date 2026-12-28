@@ -13,7 +13,7 @@ Nothing else to install. About 39 MB.
 4. In game, type `//lua load bagsync`. From then on the addon starts everything by itself.
 
 To update, close the FFXI Inventory window, replace the `bagsync` folder's files with the new ones, double-click `start.bat`
-once, and type `//lua reload bagsync`. `README.txt` in the folder explains everything else.
+once, and type `//lua reload bagsync`.
 
 It never drops, sells or uses your items. Like any third-party addon, it is against Square Enix's terms.
 This is an early version: try it with a few cheap items first.
